@@ -1,0 +1,38 @@
+[
+  {
+    "id": "4e643273-da67-4caf-b993-6dfb68d64115",
+    "title": "Submit Assignment(JAVA)",
+    "description": "2 coding questions.",
+    "completed": false,
+    "priority": "Medium",
+    "createdAt": "2026-06-27T18:46:23.079Z",
+    "updatedAt": "2026-06-27T18:46:23.079Z"
+  },
+  {
+    "id": "f5858edb-c110-4900-ab2a-36a882884c5d",
+    "title": "Study for OOPS test",
+    "description": "Module 1 & Module 2",
+    "completed": false,
+    "priority": "High",
+    "createdAt": "2026-06-27T18:48:44.615Z",
+    "updatedAt": "2026-06-27T18:48:44.615Z"
+  },
+  {
+    "id": "8a8a4229-51f2-484b-84c8-0e1a07ca872e",
+    "title": "Create flashcards",
+    "description": "for active recall studying on newly learned concepts.",
+    "completed": false,
+    "priority": "Medium",
+    "createdAt": "2026-06-27T18:51:08.646Z",
+    "updatedAt": "2026-06-27T18:51:08.646Z"
+  },
+  {
+    "id": "0566008f-fc7c-4ceb-8dc1-d7a71a52b5a0",
+    "title": "Design outline and architecture",
+    "description": "Draft a strong outline for an upcoming essay or research paper along with its architecture.",
+    "completed": false,
+    "priority": "High",
+    "createdAt": "2026-06-27T18:51:36.162Z",
+    "updatedAt": "2026-06-27T19:02:17.353Z"
+  }
+]
